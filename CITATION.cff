@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the software, the ELOPE dataset and the original challenge paper where appropriate."
+title: "ELOPE lunar descent velocity estimation and visual gap analysis"
+type: software
+version: 1.0.0
+date-released: 2026-12-12
+authors:
+  - name: "ELOPE contributors"
+repository-code: "https://github.com/dongfangxy/elope-lunar-descent"
+license: MIT
+keywords:
+  - lunar descent
+  - event cameras
+  - optical flow
+  - velocity estimation
+  - uncertainty
