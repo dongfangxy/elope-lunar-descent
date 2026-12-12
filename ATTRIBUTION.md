@@ -10,6 +10,8 @@ The numeric arrays, event projections, derived images, velocity estimates and su
 
 ## Research and software
 
+The [leaderboard screenshot](docs/elope-postmortem-leaderboard-2026-12-12.png) shows the [ESA Kelvins ELOPE postmortem leaderboard](https://kelvins.esa.int/elope/leaderboard/postmortem-leaderboard) on 12 December 2026. The website design, artwork and third-party marks remain the property of their respective owners and are excluded from the project licences.
+
 The competition is described by Fanti et al., [Event-based lunar optical flow egomotion estimation challenge: design and results of the ELOPE competition](https://doi.org/10.1038/s44453-026-00033-0), npj Space Exploration 2, 18 (2026). The dated numerical comparison in result/receipt.json is a factual extract from the [ESA Kelvins postmortem leaderboard](https://kelvins.esa.int/elope/leaderboard/postmortem-leaderboard), separate from the original competition.
 
 The context illustration in art/ was rendered with Blender using original procedural geometry. Its source files and the resulting illustration are included under the project MIT licence. It does not depict the actual benchmark terrain. No publisher figures, third-party design guides, manuscript PDFs, external video, browser profiles or account files are distributed. Python packages and Blender retain their own licences and are not bundled. OpenAI Codex assisted with software development, experiments and documentation. The project is independent of ESA, the dataset authors and the publisher.

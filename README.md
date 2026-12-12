@@ -6,7 +6,13 @@ An event camera may record thousands of features over a descent but provide few 
 
 On the 28 labelled ELOPE descents, early gaps caused the largest average increase in velocity error in metres per second. With the same estimated velocities, dividing each error by altitude made late gaps more costly on average. The experiment removes constraints from the final fit. It does not simulate complete camera failure.
 
-On 12 December 2026 the [ESA ELOPE postmortem leaderboard](https://kelvins.esa.int/elope/leaderboard/postmortem-leaderboard) recorded **0.0007696360321433254** for the combined estimate. The previous leading score was 0.0010306832672219081. The difference is 25.33% relative to that score. The [archived result](result/receipt.json) concerns the postmortem board. SOMIS-LAB won the [original competition](https://kelvins.esa.int/elope/leaderboard/results).
+## First place on the ELOPE postmortem leaderboard
+
+On 12 December 2026, Chengxi Zhang ranked **first** on the [ESA ELOPE postmortem leaderboard](https://kelvins.esa.int/elope/leaderboard/postmortem-leaderboard) with a score of **0.0007696360321433254**. The error was 25.33% lower than Team HRI's previous leading score of 0.0010306832672219081.
+
+[![ESA Kelvins ELOPE postmortem leaderboard on 12 December 2026 showing Chengxi Zhang in first place, followed by Team HRI and jango](docs/elope-postmortem-leaderboard-2026-12-12.png)](docs/elope-postmortem-leaderboard-2026-12-12.png)
+
+The [archived result](result/receipt.json) records the postmortem ranking. SOMIS-LAB won the [original competition](https://kelvins.esa.int/elope/leaderboard/results).
 
 ## Verify the results
 
