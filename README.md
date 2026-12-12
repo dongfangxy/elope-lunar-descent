@@ -2,6 +2,8 @@
 
 An event camera may record thousands of features over a descent but provide few matches at a critical time. This repository lets you estimate three-dimensional velocity from events, attitude and range, and test how the timing of missing visual matches changes the error.
 
+[How to cite](#how-to-cite) · [BibTeX](CITATION.bib)
+
 ![Projected events from a simulated lunar descent and the change in gap ordering](docs/overview.jpg)
 
 On the 28 labelled ELOPE descents, early gaps caused the largest average increase in velocity error in metres per second. With the same estimated velocities, dividing each error by altitude made late gaps more costly on average. The experiment removes constraints from the final fit. It does not simulate complete camera failure.
@@ -66,4 +68,18 @@ python -B analysis/overview.py
 python -B analysis/data_tables.py
 ~~~
 
-See the [implementation notes](IMPLEMENTATION.md), [data dictionary](DATA_DICTIONARY.md), [software licence](LICENSE) and [data attribution](ATTRIBUTION.md). Code and original documentation are MIT licensed. ELOPE data and derived numeric products are CC BY 4.0. Please cite the dataset and challenge paper as well as the version of the software you use.
+See the [implementation notes](IMPLEMENTATION.md), [data dictionary](DATA_DICTIONARY.md), [software licence](LICENSE) and [data attribution](ATTRIBUTION.md). Code and original documentation are MIT licensed. ELOPE data and derived numeric products are CC BY 4.0.
+
+## How to cite
+
+For the method and findings, cite the submitted manuscript.
+
+> Zhang, C., Dai, M. & Wu, J. Predicted motion improves visual matching and velocity estimation during simulated lunar descent. Manuscript submitted to *npj Space Exploration* (2026).
+
+If you use the code, also cite the version you used.
+
+> ELOPE contributors. *ELOPE lunar descent velocity estimation and visual gap analysis*. [Version 1.0.0](https://github.com/dongfangxy/elope-lunar-descent/tree/v1.0.0) (2026).
+
+[BibTeX for both works](CITATION.bib) · [Citation metadata](CITATION.cff)
+
+Please also credit the [ELOPE dataset](https://doi.org/10.5281/zenodo.15421707) and the [original challenge paper by Fanti et al.](https://doi.org/10.1038/s44453-026-00033-0) when using the benchmark.

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the software, the ELOPE dataset and the original challenge paper where appropriate."
+message: "Please cite the manuscript for the method and findings. If you use the code, also cite the software version you used."
 title: "ELOPE lunar descent velocity estimation and visual gap analysis"
 type: software
 version: 1.0.0
@@ -8,6 +8,19 @@ authors:
   - name: "ELOPE contributors"
 repository-code: "https://github.com/dongfangxy/elope-lunar-descent"
 license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Predicted motion improves visual matching and velocity estimation during simulated lunar descent"
+  authors:
+    - family-names: Zhang
+      given-names: Chengxi
+    - family-names: Dai
+      given-names: Mingzhe
+    - family-names: Wu
+      given-names: Jin
+  year: 2026
+  status: submitted
+  notes: "Manuscript submitted to npj Space Exploration."
 keywords:
   - lunar descent
   - event cameras
